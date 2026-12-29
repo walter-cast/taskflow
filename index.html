@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Gestor de tareas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <span class="badge">PRODUCTIVIDAD PROFESIONAL</span>
+            <h1>Task<span>Flow.</span></h1>
+            <p>Organiza tus tareas. Enfócate en lo importante.</p>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>Total</span>
+                <strong id="total">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Pendientes</span>
+                <strong id="pending">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Completadas</span>
+                <strong id="completed">0</strong>
+            </div>
+
+        </section>
+
+        <section class="task-panel">
+            <form id="task-form" class="task-form">
+                <input 
+                    type="text"
+                    id="task-input"
+                    placeholder="¿Qué necesitas hacer?"
+                    maxlength="100"
+                    required
+                >
+                <button type="submit" id="submit-btn">+ Agregar</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">
+                    Todas
+                </button>
+
+                <button class="filter" data-filter="pending">
+                    Pendientes
+                </button>
+
+                <button class="filter" data-filter="completed">
+                    Completadas
+                </button>
+            </div>
+
+            <button id="clear-completed" type="button">
+                Eliminar completadas
+            </button>
+
+            <ul id="task-list" class="task-list"></ul>
+
+            <p id="empty-message" class="empty-message">
+                No hay tareas para mostrar
+            </p>
+        </section>
+
+        <footer>
+            <p>TaskFlow © 2026 | Mi primer proyecto JavaScript</p>
+        </footer>
+    </main>
+</body>
+</html>
